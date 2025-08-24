@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Buddies SL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="https://fav.farm/✈️" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home">
+        <span class="brand-logo">TB</span>
+        <span class="brand-name">Travel Buddies <span>SL</span></span>
+      </a>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="https://www.youtube.com/@TravelBuddiesSL" target="_blank" class="btn btn--sm">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero parallax">
+    <img class="hero-bg" src="oliver-sjostrom-rhlV7hF-sVY-unsplash.jpg" alt="Sri Lanka mountains">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container reveal-up">
+      <div class="profile">
+        <img src="vdvsvsdv2.jpg" alt="Profile" />
+      </div>
+      <h1>Explore Sri Lanka with <span>Travel Buddies</span></h1>
+      <p>Travel vloggers bringing you hidden gems, epic hikes, and real stories.</p>
+      <div class="cta">
+        <a class="btn" href="#videos">Watch Videos</a>
+        <a class="btn btn--ghost" href="#destinations">Popular Spots</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations Grid -->
+  <section id="destinations" class="section container">
+    <header class="section-head reveal-up">
+      <h2 class="section-title">Featured Destinations</h2>
+      <p class="muted">Hand-picked trails and views we loved filming.</p>
+    </header>
+
+    <div class="grid cards">
+      <!-- Card 1 -->
+      <article class="card reveal-fade">
+        <div class="card-media">
+          <img src="img/hortonplains.jpg" alt="horton plains" />
+        </div>
+        <div class="card-body">
+          <h3>HORTON PLAINS</h3>
+          <p class="muted">Foggy ridgelines, pine forests, and cinematic sunrise shots.</p>
+          <div class="card-actions">
+            <a class="btn btn--pill" href="https://youtu.be/2jt1uuNmhH4?si=3VTzxtucKcjDT2jL"><span class="icon">▶</span> Watch</a>
+            <span class="tag">Central Province</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card reveal-fade">
+        <div class="card-media">
+          <img src="img/adamspeak maliboa.jpg" alt="Horton Plains" />
+        </div>
+        <div class="card-body">
+          <h3>Adam's Peak</h3>
+          <p class="muted">World’s End cliffs, cloud forests and timeless grasslands.</p>
+          <div class="card-actions">
+            <a class="btn btn--pill" href="https://youtu.be/o-HgDzqkbn0?si=73arMCpovwm81UR4"><span class="icon">▶</span> Watch</a>
+            <span class="tag">Sabaragamuwa</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card reveal-fade">
+        <div class="card-media">
+          <img src="img/kabaragala.jpg" alt="Kabaragala" />
+        </div>
+        <div class="card-body">
+          <h3>Kabaragala</h3>
+          <p class="muted">Tea country panoramas and golden-hour silhouettes.</p>
+          <div class="card-actions">
+            <a class="btn btn--pill" href="https://youtu.be/QTMRIT4PfaY?si=IBkEivfq9zPQ6NcK"><span class="icon">▶</span> Watch</a>
+            <span class="tag">Sabaragamuwa province</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Video row -->
+  <section id="videos" class="section container">
+    <header class="section-head reveal-up">
+      <h2 class="section-title">Latest Videos</h2>
+      <p class="muted">Fresh drops from trails, trains and towns.</p>
+    </header>
+
+    <div class="video-row">
+      <article class="video-card reveal-fade">
+        <div class="thumb">
+          <img src="jk-gJhev0YgUcE-unsplash.jpg" alt="Train ride" />
+          <button class="play" data-video="https://www.youtube.com/embed/aqz-KE-bpKQ?autoplay=1" aria-label="Play video">▶</button>
+        </div>
+        <h3>Train to the Clouds</h3>
+      </article>
+
+      <article class="video-card reveal-fade">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1200&auto=format&fit=crop" alt="River trek" />
+          <button class="play" data-video="https://www.youtube.com/embed/aqz-KE-bpKQ?autoplay=1" aria-label="Play video">▶</button>
+        </div>
+        <h3>Hidden River Trek</h3>
+      </article>
+
+      <article class="video-card reveal-fade">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop" alt="Sunrise peak" />
+          <button class="play" data-video="https://www.youtube.com/embed/aqz-KE-bpKQ?autoplay=1" aria-label="Play video">▶</button>
+        </div>
+        <h3>Sunrise Peak</h3>
+      </article>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-label="Video player">
+        <button class="modal-close" aria-label="Close video">✕</button>
+        <iframe id="player" src="" title="Video player" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+      <div class="backdrop"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section container about">
+    <div class="about-text reveal-up">
+      <h2 class="section-title">Who We Are</h2>
+      <p class="lead">We’re friends who hike, film and share the true feel of Sri Lanka—beyond postcards. Expect tips, maps, budgets and laughs.</p>
+      <ul class="bullets muted">
+        <li>Budget-friendly travel guides</li>
+        <li>Drone + POV cinematics</li>
+        <li>Real food & local stays</li>
+      </ul>
+      <a class="btn" href="#contact">Join the Journey</a>
+    </div>
+    <div class="about-media reveal-fade">
+      <img src="img/GOPR3041.jpg" alt="Team" />
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand--light" href="#home">
+          <span class="brand-logo">TB</span>
+          <span class="brand-name">Travel Buddies <span>SL</span></span>
+        </a>
+        <p class="muted">Say hi on socials or drop your email—we’ll send our best routes & tips.</p>
+        <form class="subscribe" id="subscribe">
+          <input type="email" name="email" placeholder="Email address" required />
+          <button class="btn btn--sm" type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow</h4>
+        <ul class="socials">
+          <li><a href="https://www.youtube.com/@TravelBuddiesSL" target="_blank" aria-label="YouTube">YouTube</a></li>
+          <li><a href="https://www.instagram.com/travel_buddies_sl" target="_blank" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://facebook.com/profile.php?id=61558812579336" target="_blank" aria-label="Facebook">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>© <span id="year"></span> Travel Buddies SL. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
